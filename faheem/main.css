@@ -60,3 +60,5 @@ footer{background:#091a19;color:#c3d3cc;padding:44px 0 50px}footer .wrap{display
 .nx{margin-top:34px;border-top:1.5px solid #b6cfc3}.nx summary{display:flex;align-items:center;gap:16px;min-height:68px;cursor:pointer;list-style:none;font:600 22px/1.5 "Alexandria"}.nx summary::-webkit-details-marker{display:none}.nx summary:after{content:"";width:11px;height:11px;border:solid var(--green);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin-inline-start:auto;transition:transform .25s}.nx .sv7 div{border-color:#cfe0d7}.sv7 bdi{font-weight:500;font-size:16px;color:var(--mut)}
 #fnote{background:#fff3d9;color:#5f4107;border-radius:14px;padding:12px 16px;font-size:16px}
 @media(max-width:700px){.two{grid-template-columns:1fr}.hero h1{font-size:38px}}
+
+.reach{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:22px;font-weight:600}.reach a{color:var(--gold,#ffd072);min-height:44px;display:inline-flex;align-items:center;text-underline-offset:6px}.reach a[hidden]{display:none}

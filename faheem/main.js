@@ -13,7 +13,7 @@
   const bars = (v, h) => { const m = Math.max(...v); return `<div><div class="brs">${v.map((x) => `<i class="${x === m ? 'mx' : ''}" style="--v:${Math.round(x / m * 96)}"></i>`).join('')}</div><div class="hrs">${h.map((x) => `<span>${x}</span>`).join('')}</div></div>`; };
   const H = [12, 1, 2, 7, 8, 9, 10, 11];
   const SC = {
-    menu: () => menu(['tashreeb', 'dolma', 'kubba', 'laban'], '', 'بيت دجلة', 'ب', ['الأكثر طلباً', 'أطباق', 'مشروبات']),
+    menu: () => menu(['tashreeb', 'dolma', 'kubba', 'laban'], '', 'بيت دجلة', 'ب', ['الكل', 'أطباق', 'مشروبات']),
     chat: () => ph(`<div class="sc-h br">${fa}<span><b>فهيم</b><small>محادثة مكتوبة</small></span></div><ol class="ct"><li>هلا بيك! شتحب تاكل اليوم؟</li><li class="me">عندي 15 ألف، أريد شي مشبع ومو حار</li><li>أنصحك بتشريب اللحم، ويّاه لبن أربيل. المجموع 13,500.</li><li class="dish">${dish('tashreeb')}<span><b>تشريب لحم</b>12,000 د.ع</span></li><li class="me">إي، ضيفهم</li></ol>`),
     cart: () => ph(`${head()}${lines}<span class="bt">أرسل الطلب</span><p class="nt">وصل للمطعم. بانتظار موافقتهم.</p>`),
     cashier: () => tb(bar('طلبات جديدة', 'الكاشير') + pad(ord('طاولة 4', 27, 'تشريب لحم، لبن أربيل<br>13,500 د.ع', 'قبول الطلب', 'g') + ord('طاولة 7', 26, 'دولمة، چاي عدد 2', 'بالمطبخ', 'm') + ord('طاولة 2', 25, 'كبة حلب', 'وصل', ''))),
@@ -64,3 +64,5 @@
   if (location.protocol === 'file:') { const n = document.createElement('p'); n.textContent = 'حتى تشتغل الجولة، افتح الموقع من ملف OPEN-WEBSITE، مو من هذا الملف مباشرة.'; n.style.cssText = 'position:fixed;inset:auto 0 0;z-index:90;margin:0;padding:16px;background:#ffd27a;color:#1c2a20;text-align:center;font-weight:600'; document.body.append(n); }
   const cs = $('#faheem'); if (calm) ask(0); else new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { ask(0); o.disconnect(); } }, { threshold: .3 }).observe(cs);
 })();
+
+{ const a = document.getElementById('mail'), e = window.FAHEEM_EMAIL; if (a && e) { a.textContent = e; a.href = 'mailto:' + e; a.hidden = false; } }
