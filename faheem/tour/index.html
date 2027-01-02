@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><title>تجوّل داخل مطعم فهيم</title>
+<meta name="description" content="جولة ثلاثية الأبعاد داخل مطعم افتراضي: تابع طلب واحد من الطاولة لحد صاحب المطعم.">
+<meta name="theme-color" content="#0b1d1c"><link rel="icon" type="image/png" href="../assets/faheem-icon.png">
+<link rel="stylesheet" href="../assets/fonts.css"><link rel="stylesheet" href="../assets/screens.css"><link rel="stylesheet" href="tour.css">
+<script type="module" src="tour.js"></script>
+</head>
+<body>
+<main id="stage" data-load="y" data-intro="y" data-mode="wait" data-free="n" data-dev="n">
+  <div id="poster" aria-hidden="true"></div>
+  <canvas id="gl" aria-label="مطعم بيت دجلة ثلاثي الأبعاد"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+  <div id="spots" hidden></div>
+  <header>
+    <a class="back" href="../index.html"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>رجوع للموقع</a>
+    <span class="tag">مطعم وبيانات افتراضية</span>
+    <button id="free" type="button" aria-pressed="false">تجوّل براحتك</button>
+  </header>
+  <section class="intro">
+    <h1>ادخل المطعم، وشوف فهيم يشتغل</h1>
+    <p>تابع طلب واحد من لحظة ما الزبون يگعد، لحد ما يوصل لتقرير صاحب المطعم.</p>
+    <button id="begin" type="button">ابدأ الجولة</button>
+    <div id="load" role="status"><i></i><span>نجهّز المطعم <b id="pct">0%</b></span></div>
+  </section>
+  <section id="cap" aria-live="polite"></section>
+  <section id="dev" aria-hidden="true"></section>
+  <p id="note" role="status" hidden>جهازك ما يشغّل العرض الثلاثي، فدنعرضلك نفس الجولة بالصور.</p>
+  <nav aria-label="محطات الجولة">
+    <div class="ctl"><button id="prev" type="button" aria-label="المحطة السابقة"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button><button id="play" type="button"></button><button id="next" type="button" aria-label="المحطة التالية"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button></div>
+    <ol id="chapters"></ol>
+  </nav>
+</main>
+<script>if(location.protocol==='file:'){document.querySelector('#load span').textContent='حتى تشتغل الجولة، افتح الموقع من ملف OPEN-WEBSITE.'}</script>
+<noscript><p style="padding:2rem;color:#fff">الجولة تحتاج JavaScript. <a href="../index.html">رجوع للموقع</a></p></noscript>
+</body></html>

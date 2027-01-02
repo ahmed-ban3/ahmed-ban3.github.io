@@ -1,0 +1,29 @@
+/* The product screens shown on the site and inside the tour. Same parts everywhere. */
+.ph{--ink:#15293a;--brand:#0f6a52;--soft:#e3f0ea;width:292px;background:#0d1a22;border-radius:42px;padding:9px;box-shadow:0 30px 70px -20px rgba(6,20,22,.55);flex:none}
+.ph>.in{background:#f6f8f6;border-radius:34px;overflow:hidden;height:560px;display:flex;flex-direction:column;color:var(--ink);font:400 14px/1.55 "Plex",sans-serif;position:relative}
+.sc-h{display:flex;align-items:center;gap:10px;padding:18px 18px 12px;background:#fff}
+.sc-h b{font:600 16px/1.3 "Alexandria",sans-serif;display:block}.sc-h small{font-size:13px;color:#566771}
+.sc-h .mk{width:38px;height:38px;border-radius:12px;background:#16362d;color:#ecc77c;display:grid;place-items:center;font:600 17px "Alexandria"}
+.sc-h img{width:38px;height:auto}
+.sc-h.br{background:var(--brand);color:#fff}.sc-h.br small{color:#d4ebe1}
+.chips{display:flex;gap:7px;padding:10px 16px;overflow:hidden}.chips span{background:#fff;border:1px solid #dbe4df;border-radius:20px;padding:4px 13px;font-size:13px;white-space:nowrap}.chips .on{background:var(--ink);border-color:var(--ink);color:#fff}
+.mn{list-style:none;margin:0;padding:2px 14px;display:grid;gap:9px}.mn li{display:grid;grid-template-columns:64px 1fr;gap:11px;align-items:center;background:#fff;border-radius:16px;padding:7px}
+.mn img{width:64px;height:64px;object-fit:cover;border-radius:11px}.mn b{font:600 14.5px/1.4 "Alexandria";display:block}.mn small{font-size:13px;color:#566771;display:block;line-height:1.4}.mn em{font-style:normal;font-weight:600;color:var(--brand);font-size:14px}
+.ct{list-style:none;margin:0;padding:14px;display:flex;flex-direction:column;gap:9px;flex:1;justify-content:flex-end;overflow:hidden}
+.ct li{max-width:84%;padding:9px 13px;border-radius:17px;background:var(--soft);align-self:flex-start;border-start-start-radius:5px;font-size:14px}.ct .me{background:var(--ink);color:#fff;align-self:flex-end;border-radius:17px;border-start-end-radius:5px}
+.ct .dish{padding:7px;background:#fff;border:1px solid #dbe4df;display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:center;width:84%}.ct .dish img{width:58px;height:58px;object-fit:cover;border-radius:11px}.ct .dish b{display:block;font-weight:600}
+.ln{list-style:none;margin:0;padding:6px 18px}.ln li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #e0e8e3}.ln b{font-weight:600;white-space:nowrap}.ln .tt{font:600 16px "Alexandria";border:0}
+.bt{display:block;margin:10px 16px;padding:12px;border-radius:26px;background:var(--brand);color:#fff;text-align:center;font:600 15px "Alexandria"}.bt.gh{background:#fff;color:var(--brand);border:1.5px solid var(--brand)}
+.nt{margin:6px 16px;padding:12px 15px;border-radius:16px;background:#fff3d9;color:#6b4a0b;font-size:14px}.nt.ok{background:var(--soft);color:#0b4d3b}
+.st{list-style:none;margin:4px 20px;padding:0}.st li{position:relative;padding:9px 30px 9px 0;color:#566771}.st li:before{content:"";position:absolute;right:2px;top:15px;width:12px;height:12px;border-radius:50%;border:2px solid #b9c8c0;background:#f6f8f6;z-index:1}.st li:after{content:"";position:absolute;right:8px;top:24px;height:100%;width:2px;background:#d4dfd9}.st li:last-child:after{display:none}
+.st .dn{color:var(--ink)}.st .dn:before{background:var(--brand);border-color:var(--brand)}.st .dn:after{background:var(--brand)}.st .nw{font-weight:600;color:var(--ink)}.st .nw:before{border-color:#c8862a;background:#f5c56a}
+.sv{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 16px}.sv span{background:#fff;border:1px solid #dbe4df;border-radius:14px;padding:10px;text-align:center;font-size:14px}.sv .on{background:var(--soft);border-color:#8cc7ae;color:#0b4d3b;font-weight:600}
+.tb{--ink:#15293a;--brand:#0f6a52;--soft:#e3f0ea;background:#0d1a22;border-radius:26px;padding:11px;box-shadow:0 30px 70px -20px rgba(6,20,22,.5);width:100%}
+.tb>.in{background:#eef3f0;border-radius:17px;overflow:hidden;color:var(--ink);font:400 14px/1.55 "Plex",sans-serif}
+.tb .bar{display:flex;align-items:center;gap:11px;background:#15293a;color:#fff;padding:12px 18px;font:600 15px "Alexandria"}.tb .bar img{width:30px;height:auto}.tb .bar span{margin-inline-start:auto;font:400 13px "Plex";color:#b9cbd5}
+.or{background:#fff;border-radius:15px;padding:13px 15px}.or h5{margin:0;font:600 15.5px/1.4 "Alexandria";display:flex;justify-content:space-between;gap:8px}.or h5 i{font:400 13px "Plex";color:#566771}.or p{margin:4px 0 11px;color:#44555f;font-size:14px}
+.pl{display:inline-block;border-radius:20px;padding:4px 13px;font-size:13px;font-weight:600;background:#e6ebe9;color:#3f505a}.pl.g{background:var(--brand);color:#fff}.pl.y{background:#f8dfab;color:#5f4107}.pl.m{background:#cdebdc;color:#0b4d3b}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.kp div{background:#fff;border-radius:14px;padding:11px 13px;font-size:13px;color:#566771}.kp b{display:block;font:600 19px/1.5 "Alexandria";color:var(--ink);white-space:nowrap}
+.br{}.brs{display:flex;align-items:flex-end;gap:7px;height:118px;padding:14px 14px 0;background:#fff;border-radius:14px 14px 0 0}.brs i{flex:1;background:#a9d8c3;border-radius:6px 6px 0 0;height:calc(var(--v)*1%)}.brs .mx{background:var(--brand)}
+.hrs{display:flex;gap:7px;background:#fff;border-radius:0 0 14px 14px;padding:3px 14px 10px;font-size:12.5px;color:#566771}.hrs span{flex:1;text-align:center}
+.tb .bar img,.sc-h.br img{background:#fff;border-radius:10px;padding:5px}
