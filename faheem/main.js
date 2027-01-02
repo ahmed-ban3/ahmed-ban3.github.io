@@ -5,7 +5,7 @@
   const ph = (x, c = '') => `<div class="ph ${c}"><div class="in">${x}</div></div>`, tb = (x) => `<div class="tb"><div class="in">${x}</div></div>`;
   const head = (n = 'بيت دجلة', m = 'ب') => `<div class="sc-h"><span class="mk">${m}</span><span><b>${n}</b><small>طاولة 4</small></span></div>`;
   const D = { tashreeb: ['تشريب لحم', 'خبز مشرّب بمرق اللحم', '12,000'], dolma: ['دولمة', 'ورق عنب وخضار محشية', '10,000'], kubba: ['كبة حلب', 'كبة تمن مقلية', '6,000'], laban: ['لبن أربيل', 'بارد', '1,500'], chai: ['چاي مهيّل', 'استكان', '1,000'] };
-  const li = (k) => `<li>${dish(k)}<span><b>${D[k][0]}</b><small>${D[k][1]}</small><em>${D[k][2]}</em></span></li>`;
+  const li = (k) => `<li>${dish(k)}<span><b>${D[k][0]}</b><small>${D[k][1]}</small><em>${D[k][2]} د.ع</em></span></li>`;
   const menu = (ks, c, n, m, chips) => ph(`${head(n, m)}<div class="chips">${chips.map((x, i) => `<span class="${i ? '' : 'on'}">${x}</span>`).join('')}</div><ul class="mn">${ks.map(li).join('')}</ul><span class="fab">${fa}</span>`, c);
   const lines = '<ul class="ln"><li>تشريب لحم<b>12,000</b></li><li>لبن أربيل<b>1,500</b></li><li class="tt">المجموع<b>13,500 د.ع</b></li></ul>';
   const ord = (t, n, i, p, c) => `<div class="or"><h5>${t}<i>طلب ${n}</i></h5><p>${i}</p><span class="pl ${c}">${p}</span></div>`;
@@ -29,13 +29,13 @@
   const tabs = (bs, on) => { const sel = (i, f) => { bs.forEach((b, k) => { b.setAttribute('aria-selected', k === i); b.tabIndex = k === i ? 0 : -1; }); if (f) bs[i].focus({ preventScroll: true }); const p = bs[i].closest('.jl,.tabs'); const t = bs[i].closest('li') || bs[i]; if (p.scrollWidth > p.clientWidth) { const a = t.getBoundingClientRect(), b = p.getBoundingClientRect(); p.scrollBy({ left: a.left + a.width / 2 - b.left - b.width / 2, behavior: calm ? 'auto' : 'smooth' }); } on(bs[i], i); }; bs.forEach((b, i) => { b.addEventListener('click', () => sel(i)); b.addEventListener('keydown', (e) => { const d = { ArrowDown: 1, ArrowLeft: 1, ArrowUp: -1, ArrowRight: -1 }[e.key]; if (d) { e.preventDefault(); sel((i + d + bs.length) % bs.length, true); } }); }); return sel; };
   tabs($$('#jr [role=tab]'), (b) => { put($('#jdev'), SC[b.dataset.s]()); pic($('#jimg'), b.dataset.i); })(0);
   const RT = {
-    cashier: ['cashier', 'cashier', 'الكاشير', 'كل طلب يوصل مرتّب، وهو يقرر.', ['رقم الطاولة والأصناف والملاحظات بمكان واحد.', 'يقبل الطلب قبل ما يروح للمطبخ.', 'يشوف الفاتورة ويسجل الدفع.', 'تنبيه على الطاولات المتأخرة.']],
+    cashier: ['cashier', 'cashier', 'الكاشير', 'كل طلب يوصل مرتّب، وهو يقرر.', ['رقم الطاولة والأصناف والملاحظات بمكان واحد.', 'يقبل الطلب قبل ما يروح للمطبخ.', 'يشوف الفاتورة ويسجل الدفع.', 'يستلم طلبات الخدمة من الطاولات.']],
     kitchen: ['kitchen', 'kitchen', 'المطبخ', 'شاشة وحدة بدل الوصولات والصياح.', ['الطلبات المقبولة بس، بالترتيب.', 'ملاحظات الزبون تبيّن ويّا الصنف.', 'يتجهز، جاهز، انقدّم. والزبون يشوفها.']],
-    menu: ['madmin', 'phone', 'إدارة المنيو', 'تغيّر سعر أو صنف بدون ما تطبع منيو جديد.', ['نقرأ منيوك من صورة أو PDF.', 'تراجع قبل النشر، وترجع لنسخة سابقة.', 'عروض بوقت محدد.', 'رموز الطاولات تنطبع من اللوحة.']],
+    menu: ['madmin', 'phone', 'إدارة المنيو', 'تغيّر سعر أو صنف بدون ما تطبع منيو جديد.', ['نقرأ منيوك من صورة أو PDF.', 'تراجع قبل النشر، وترجع لنسخة سابقة.', 'أحجام وإضافات بأسعارها.', 'رموز الطاولات تنطبع من اللوحة.']],
     staff: ['staff', 'hall', 'الموظفون', 'كل واحد يشوف اللي يخص شغله.', ['حساب لكل موظف.', 'صلاحيات حسب الدور والفرع.', 'طلبات الطاولات توصل للمسؤول عنها.']],
-    owner: ['owner', 'owner', 'التقارير', 'تعرف شنو صار اليوم قبل ما تسأل أحد.', ['مبيعات اليوم والشهر ومعدل الفاتورة.', 'شگد زادت المبيعات من اقتراحات فهيم.', 'بعد الإطلاق: أوقات الذروة، الأطباق الضعيفة، والأسئلة المتكررة.']]
+    owner: ['owner', 'owner', 'التقارير', 'تعرف شنو صار اليوم قبل ما تسأل أحد.', ['مبيعات اليوم والشهر ومعدل الفاتورة.', 'الأكثر طلباً وأوقات الذروة.', 'ملخص يومي يوصلك على واتساب.'], 1]
   };
-  tabs($$('.tabs [role=tab]'), (b) => { const r = RT[b.dataset.r]; $('#rt').innerHTML = `<h3>${r[3]}</h3><ul class="ck">${r[4].map((x) => `<li>${x}</li>`).join('')}</ul>`; put($('#rdev'), SC[r[0]]()); pic($('#rimg'), r[1]); })(0);
+  tabs($$('.tabs [role=tab]'), (b) => { const r = RT[b.dataset.r]; $('#rt').innerHTML = `${r[5] ? '<em class="st2">مراحل قادمة</em>' : ''}<h3>${r[3]}</h3><ul class="ck">${r[4].map((x) => `<li>${x}</li>`).join('')}</ul>`; put($('#rdev'), SC[r[0]]()); pic($('#rimg'), r[1]); })(0);
   $('#svc').innerHTML = SC.status();
   const press = (bs, on) => bs.forEach((b) => b.addEventListener('click', () => { bs.forEach((x) => x.setAttribute('aria-pressed', x === b)); on(b); }));
   const TH = { a: () => SC.menu(), b: () => menu(['kubba', 'dolma', 'laban', 'tashreeb'], 't-b', 'جمر', 'ج', ['المشاوي', 'برگر', 'مقبلات']), c: () => menu(['chai', 'laban', 'kubba', 'dolma'], 't-c', 'ليالي', 'ل', ['مشروبات', 'حلويات', 'خفيف']) };
@@ -58,6 +58,7 @@
   const nav = $('#nav'), bg = $('#burger'); const shut = (o) => { nav.classList.toggle('open', o); bg.setAttribute('aria-expanded', o); top(); }; bg.addEventListener('click', () => shut(!nav.classList.contains('open'))); nav.addEventListener('click', (e) => e.target.closest('a') && shut(false)); addEventListener('keydown', (e) => e.key === 'Escape' && shut(false));
   const ct = $('#contact'); function top() { $('.top').classList.toggle('on', scrollY > 30 || nav.classList.contains('open')); $('#mcta').classList.toggle('on', scrollY > innerHeight * .8 && ct.getBoundingClientRect().top > innerHeight * .8); } addEventListener('scroll', top, { passive: true }); top();
   const local = /^(localhost|\[::1\]|)$|^127\.|claude|github\.io/.test(location.hostname) || location.protocol === 'file:';
+  if (local) $('#fnote').hidden = false;
   $('#leadForm').addEventListener('submit', (e) => { if (local) { e.preventDefault(); $('#fmsg').textContent = 'هاي معاينة، فما انرسل شي. الإرسال يشتغل بعد نشر الموقع.'; } });
   if (!calm && 'IntersectionObserver' in window) { const els = $$('.head,.side,.txt,.vis,.lt4 article,.sv7 div,.sf div,.stp li'); const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }); els.forEach((e) => { if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('rvl'); io.observe(e); } }); }
   if (location.protocol === 'file:') { const n = document.createElement('p'); n.textContent = 'حتى تشتغل الجولة، افتح الموقع من ملف OPEN-WEBSITE، مو من هذا الملف مباشرة.'; n.style.cssText = 'position:fixed;inset:auto 0 0;z-index:90;margin:0;padding:16px;background:#ffd27a;color:#1c2a20;text-align:center;font-weight:600'; document.body.append(n); }
